@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración | S&V CELULARES</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>S&V CELULARES</h1>
+        <p>Panel de administración</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="bienvenida">
+            <h2>Administrar catálogo</h2>
+            <p>Desde aquí podrás gestionar los equipos, precios,
+               fotografías y características de tus celulares.</p>
+        </section>
+
+        <section class="acciones">
+            <h2>Gestión de productos</h2>
+
+            <button id="btnNuevoProducto">
+                + Agregar celular
+            </button>
+
+            <div id="listaProductos">
+                <!-- Aquí aparecerán los celulares -->
+            </div>
+        </section>
+
+        <section class="formulario" id="formularioProducto">
+            <h2 id="tituloFormulario">Agregar celular</h2>
+
+            <form id="formProducto">
+
+                <label for="nombre">Nombre del equipo</label>
+                <input type="text" id="nombre" required>
+
+                <label for="marca">Marca</label>
+                <input type="text" id="marca" required>
+
+                <label for="precio">Precio en soles (S/)</label>
+                <input type="number" id="precio" min="0" step="0.01" required>
+
+                <label for="caracteristicas">Características</label>
+                <textarea id="caracteristicas" rows="4" required></textarea>
+
+                <label for="imagen">Fotografía del equipo</label>
+                <input type="file" id="imagen" accept="image/*">
+
+                <button type="submit">Guardar celular</button>
+                <button type="button" id="btnCancelar">Cancelar</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
+

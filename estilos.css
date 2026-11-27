@@ -373,3 +373,107 @@ body {
     }
 
 }
+
+/* BOTON FLOTANTE DE WHATSAPP */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25D366;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    background-color: #128C7E;
+    transform: scale(1.05);
+}
+
+.whatsapp-float span {
+    font-size: 23px;
+}
+
+/* BOTONES WHATSAPP INDIVIDUALES */
+
+.whatsapp-producto {
+    display: block;
+    background-color: #25D366;
+    color: white;
+    padding: 11px 8px;
+    margin-top: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-producto:hover {
+    background-color: #128C7E;
+}
+
+/* =====================================
+   BUSCADOR DE CELULARES
+===================================== */
+
+.buscador {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 650px;
+    margin: 0 auto 15px;
+}
+
+.buscador input {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #d1d9e6;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.buscador input:focus {
+    border-color: #0284c7;
+}
+
+.buscador button {
+    background-color: #101c35;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.buscador button:hover {
+    background-color: #0284c7;
+}
+
+#mensajeBusqueda {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+@media (max-width: 450px) {
+    .buscador {
+        flex-direction: column;
+    }
+
+    .buscador button {
+        width: 100%;
+    }
+}

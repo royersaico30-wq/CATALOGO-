@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f6;
+    color: #222;
+}
+
+.encabezado {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.encabezado h1 {
+    margin-bottom: 8px;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.bienvenida,
+.acciones,
+.formulario {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #172554;
+}
+
+.bienvenida p {
+    line-height: 1.6;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px 5px 8px 0;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.formulario {
+    display: none;
+}
+
+.formulario input,
+.formulario textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.formulario label {
+    font-weight: bold;
+}
+
+#btnCancelar {
+    background: #64748b;
+}
+
+@media (max-width: 600px) {
+    .contenedor {
+        width: 95%;
+    }
+
+    .bienvenida,
+    .acciones,
+    .formulario {
+        padding: 18px;
+    }
+}

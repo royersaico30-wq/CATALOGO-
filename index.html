@@ -16,420 +16,286 @@
 
 <body>
 
-    <!-- ENCABEZADO PRINCIPAL -->
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/51930379406?text=Hola,%20estoy%20interesado%20en%20un%20celular%20de%20S%26V%20CELULARES."
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer">
+        <span>☏</span>
+        WhatsApp
+    </a>
+
+    <!-- ENCABEZADO -->
     <header class="encabezado">
-
         <div class="contenedor">
-
             <div class="logo">
                 <h1>S&V <span>CELULARES</span></h1>
                 <p>Tecnología, calidad y buenos precios</p>
             </div>
-
         </div>
-
     </header>
 
-    <!-- BARRA DE NAVEGACIÓN -->
+    <!-- NAVEGACIÓN -->
     <nav class="navegacion">
-
         <div class="contenedor">
-
             <a href="#inicio">Inicio</a>
             <a href="#samsung">Samsung</a>
             <a href="#motorola">Motorola</a>
             <a href="#redmi">Redmi</a>
             <a href="#honor">Honor</a>
             <a href="#iphone">iPhone</a>
-
         </div>
-
     </nav>
 
-    <!-- CONTENIDO PRINCIPAL -->
     <main class="contenedor" id="inicio">
 
         <!-- PRESENTACIÓN -->
         <section class="presentacion">
-
             <h2>Nuestro catálogo de celulares</h2>
-
-            <p>
-                Encuentra tu próximo smartphone.
-                Calidad, tecnología y excelentes precios.
-            </p>
-
+            <p>Encuentra tu próximo smartphone. Calidad, tecnología y excelentes precios.</p>
         </section>
 
+        <!-- BUSCADOR -->
+        <div class="buscador">
+            <input type="text" id="buscarCelular"
+                placeholder="Buscar por marca o modelo..."
+                autocomplete="off">
+
+            <button type="button" id="limpiarBusqueda">
+                Limpiar
+            </button>
+        </div>
+
+        <p id="mensajeBusqueda"></p>
+
         <!-- CATÁLOGO -->
-        <section class="seccion-catalogo">
-
-            <h2>Todos nuestros equipos</h2>
-
+        <section class="catalogo">
             <div id="catalogo">
 
                 <!-- SAMSUNG -->
-                <article class="producto" id="samsung"
-                    data-categoria="samsung">
-
+                <article class="producto" id="samsung" data-categoria="samsung">
                     <div class="imagen-producto">
-
-                        <img src="img/samsung-a16.jpg.jpeg"
-                            alt="Samsung Galaxy A16"
-                            loading="lazy">
-
+                        <img src="img/samsung-a16.jpg.jpeg" alt="Samsung Galaxy A16" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">SAMSUNG</span>
-
                         <h3>Samsung Galaxy A16</h3>
-
                         <ul>
                             <li>RAM: 4 GB</li>
                             <li>Almacenamiento: 128 GB</li>
                         </ul>
-
                         <p class="precio">S/ 599</p>
-
                     </div>
-
                 </article>
 
                 <!-- MOTOROLA -->
-                <article class="producto" id="motorola"
-                    data-categoria="motorola">
-
+                <article class="producto" id="motorola" data-categoria="motorola">
                     <div class="imagen-producto">
-
-                        <img src="img/motorola-g24.jpg.jpeg"
-                            alt="Motorola Moto G24"
-                            loading="lazy">
-
+                        <img src="img/motorola-moto-g24.jpg.jpeg" alt="Motorola Moto G24" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">MOTOROLA</span>
-
                         <h3>Motorola Moto G24</h3>
-
                         <ul>
                             <li>RAM: 8 GB</li>
                             <li>Almacenamiento: 128 GB</li>
                         </ul>
-
                         <p class="precio">S/ 449</p>
-
                     </div>
-
                 </article>
 
                 <!-- REDMI NOTE 14 -->
-                <article class="producto" id="redmi"
-                    data-categoria="redmi">
-
+                <article class="producto" id="redmi" data-categoria="redmi">
                     <div class="imagen-producto">
-
-                        <img src="img/redmi-note-15-4g.jpg.jpeg"
-                            alt="Redmi Note 14"
-                            loading="lazy">
-
+                        <img src="img/redmi-note-14.jpg.jpeg" alt="Redmi Note 14" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">XIAOMI</span>
-
                         <h3>Redmi Note 14</h3>
-
                         <ul>
                             <li>RAM: 8 GB</li>
                             <li>Almacenamiento: 256 GB</li>
                         </ul>
-
                         <p class="precio">S/ 699</p>
-
                     </div>
-
                 </article>
 
                 <!-- REDMI NOTE 15 5G -->
-                <article class="producto"
-                    data-categoria="redmi">
-
+                <article class="producto" data-categoria="redmi">
                     <div class="imagen-producto">
-
-                        <img src="img/redmi-note-15-5g.jpg.jpeg"
-                            alt="Redmi Note 15 5G"
-                            loading="lazy">
-
+                        <img src="img/redmi-note-15-5g.jpg.jpeg" alt="Redmi Note 15 5G" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">XIAOMI</span>
-
                         <span class="etiqueta">5G</span>
-
                         <h3>Redmi Note 15 5G</h3>
-
                         <ul>
                             <li>RAM: 8 GB</li>
                             <li>Almacenamiento: 256 GB</li>
                         </ul>
-
                         <p class="precio">S/ 700</p>
-
                     </div>
-
                 </article>
 
                 <!-- REDMI NOTE 15 4G -->
-                <article class="producto"
-                    data-categoria="redmi">
-
+                <article class="producto" data-categoria="redmi">
                     <div class="imagen-producto">
-
-                        <img src="img/redmi-note-15-4g.jpg.jpeg"
-                            alt="Redmi Note 15 4G"
-                            loading="lazy">
-
+                        <img src="img/redmi-note-15-4g.jpg.jpeg" alt="Redmi Note 15 4G" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">XIAOMI</span>
-
                         <h3>Redmi Note 15 4G</h3>
-
                         <ul>
                             <li>RAM: 8 GB</li>
                             <li>Almacenamiento: 256 GB</li>
                         </ul>
-
                         <p class="precio">S/ 600</p>
-
                     </div>
+                </article>
 
+                <!-- REDMI 15C 128 GB -->
+                <article class="producto" data-categoria="redmi">
+                    <div class="imagen-producto">
+                        <img src="img/redmi-15c-128.jpg" alt="Redmi 15C  GB" loading="lazy">
+                    </div>
+                    <div class="informacion">
+                        <span class="marca">XIAOMI</span>
+                        <h3>Redmi 15C 128 GB</h3>
+                        <ul>
+                            <li>Almacenamiento: 128 GB</li>
+                            <li>Pantalla: 6.9 pulgadas</li>
+                            <li>Batería: 6000 mAh</li>
+                        </ul>
+                        <p class="precio">S/ 400</p>
+                    </div>
+                </article>
+
+                <!-- REDMI 15C 256 GB -->
+                <article class="producto" data-categoria="redmi">
+                    <div class="imagen-producto">
+                        <img src="img/redmi-15c-256.jpg" alt="Redmi 15C GB" loading="lazy">
+                    </div>
+                    <div class="informacion">
+                        <span class="marca">XIAOMI</span>
+                        <h3>Redmi 15C 256 GB</h3>
+                        <ul>
+                            <li>Almacenamiento: 256 GB</li>
+                            <li>Pantalla: 6.9 pulgadas</li>
+                            <li>Batería: 6000 mAh</li>
+                        </ul>
+                        <p class="precio"> S/ 490</p>
+                    </div>
                 </article>
 
                 <!-- HONOR X7C -->
-                <article class="producto" id="honor"
-                    data-categoria="honor">
-
+                <article class="producto" id="honor" data-categoria="honor">
                     <div class="imagen-producto">
-
-                        <img src="img/honor-x7c.jpg.jpeg"
-                            alt="Honor X7c"
-                            loading="lazy">
-
+                        <img src="img/honor-x7c.jpg.jpeg" alt="Honor X7c" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">HONOR</span>
-
                         <h3>Honor X7c</h3>
-
                         <ul>
                             <li>RAM: 8 GB</li>
                             <li>Almacenamiento: 256 GB</li>
                         </ul>
-
                         <p class="precio">S/ 699</p>
-
                     </div>
-
                 </article>
 
                 <!-- HONOR X8C -->
-                <article class="producto"
-                    data-categoria="honor">
-
+                <article class="producto" data-categoria="honor">
                     <div class="imagen-producto">
-
-                        <img src="img/honor-x8c.jpg.jpeg"
-                            alt="Honor X8c"
-                            loading="lazy">
-
+                        <img src="img/honor-x8c.jpg.jpeg" alt="Honor X8c" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">HONOR</span>
-
                         <h3>Honor X8c</h3>
-
                         <ul>
                             <li>RAM: 8 GB</li>
                             <li>Almacenamiento: 256 GB</li>
                         </ul>
-
                         <p class="precio">S/ 899</p>
-
                     </div>
-
                 </article>
 
                 <!-- IPHONE 13 -->
-                <article class="producto" id="iphone"
-                    data-categoria="iphone">
-
+                <article class="producto" id="iphone" data-categoria="iphone">
                     <div class="imagen-producto">
-
-                        <img src="img/iphone-13.jpg.jpeg"
-                            alt="Apple iPhone 13"
-                            loading="lazy">
-
+                        <img src="img/iphone-13.jpg.jpeg" alt="iPhone 13" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">APPLE</span>
-
                         <h3>iPhone 13</h3>
-
-                        <ul>
-                            <li>Almacenamiento: 128 GB</li>
-                        </ul>
-
+                        <ul><li>Almacenamiento: 128 GB</li></ul>
                         <p class="precio">S/ 1,899</p>
-
                     </div>
-
                 </article>
 
                 <!-- IPHONE 14 -->
-                <article class="producto"
-                    data-categoria="iphone">
-
+                <article class="producto" data-categoria="iphone">
                     <div class="imagen-producto">
-
-                        <img src="img/iphone-14.jpg.jpeg"
-                            alt="Apple iPhone 14"
-                            loading="lazy">
-
+                        <img src="img/iphone-14.jpg.jpeg" alt="iPhone 14" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">APPLE</span>
-
                         <h3>iPhone 14</h3>
-
-                        <ul>
-                            <li>Almacenamiento: 128 GB</li>
-                        </ul>
-
+                        <ul><li>Almacenamiento: 128 GB</li></ul>
                         <p class="precio">S/ 2,499</p>
-
                     </div>
-
                 </article>
 
                 <!-- IPHONE 15 -->
-                <article class="producto"
-                    data-categoria="iphone">
-
+                <article class="producto" data-categoria="iphone">
                     <div class="imagen-producto">
-
-                        <img src="img/iphone-15.jpg.jpeg"
-                            alt="Apple iPhone 15"
-                            loading="lazy">
-
+                        <img src="img/iphone-15.jpg.jpeg" alt="iPhone 15" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">APPLE</span>
-
                         <h3>iPhone 15</h3>
-
-                        <ul>
-                            <li>Almacenamiento: 128 GB</li>
-                        </ul>
-
+                        <ul><li>Almacenamiento: 128 GB</li></ul>
                         <p class="precio">S/ 2,899</p>
-
                     </div>
-
                 </article>
 
                 <!-- IPHONE 16 -->
-                <article class="producto"
-                    data-categoria="iphone">
-
+                <article class="producto" data-categoria="iphone">
                     <div class="imagen-producto">
-
-                        <img src="img/iphone-16.jpg.jpeg"
-                            alt="Apple iPhone 16"
-                            loading="lazy">
-
+                        <img src="img/iphone-16.jpg.jpeg" alt="iPhone 16" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">APPLE</span>
-
                         <h3>iPhone 16</h3>
-
-                        <ul>
-                            <li>Almacenamiento: 128 GB</li>
-                        </ul>
-
+                        <ul><li>Almacenamiento: 128 GB</li></ul>
                         <p class="precio">S/ 3,099</p>
-
                     </div>
-
                 </article>
 
                 <!-- IPHONE 17 -->
-                <article class="producto"
-                    data-categoria="iphone">
-
+                <article class="producto" data-categoria="iphone">
                     <div class="imagen-producto">
-
-                        <img src="img/iphone-17.jpg"
-                            alt="Apple iPhone 17"
-                            loading="lazy">
-
+                        <img src="img/iphone-17-pm.png" alt="iPhone 17 pm" loading="lazy">
                     </div>
-
                     <div class="informacion">
-
                         <span class="marca">APPLE</span>
-
-                        <h3>iPhone 17</h3>
-
-                        <ul>
-                            <li>Almacenamiento: 256 GB</li>
-                        </ul>
-
+                        <h3>iPhone 17 pm</h3>
+                        <ul><li>Almacenamiento: 256 GB</li></ul>
                         <p class="precio">S/ 3,499</p>
-
                     </div>
-
                 </article>
 
             </div>
-
         </section>
-
     </main>
 
     <!-- PIE DE PÁGINA -->
     <footer class="pie-pagina">
-
         <h3>S&V CELULARES</h3>
-
         <p>Calidad, tecnología y buenos precios.</p>
-
         <p>&copy; 2026 S&V CELULARES. Todos los derechos reservados.</p>
-
     </footer>
 
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>

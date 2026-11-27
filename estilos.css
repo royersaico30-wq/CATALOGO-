@@ -1,0 +1,375 @@
+
+/* =====================================
+   1. CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f4f8;
+    color: #252525;
+    line-height: 1.6;
+}
+
+/* CONTENEDOR GENERAL */
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =====================================
+   2. ENCABEZADO
+===================================== */
+
+.encabezado {
+    background: linear-gradient(135deg, #101c35, #1d355d);
+    color: white;
+    padding: 35px 0;
+    text-align: center;
+}
+
+.logo h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.logo h1 span {
+    color: #38bdf8;
+}
+
+.logo p {
+    color: #d1d9e6;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   3. BARRA DE NAVEGACIÓN
+===================================== */
+
+.navegacion {
+    background-color: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navegacion .contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.navegacion a {
+    text-decoration: none;
+    color: #101c35;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.navegacion a:hover {
+    color: #0284c7;
+}
+
+
+/* =====================================
+   4. PRESENTACIÓN
+===================================== */
+
+.presentacion {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.presentacion h2 {
+    font-size: 30px;
+    color: #101c35;
+    margin-bottom: 10px;
+}
+
+.presentacion p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* =====================================
+   5. SECCIÓN DEL CATÁLOGO
+===================================== */
+
+.seccion-catalogo {
+    padding: 20px 0 50px;
+}
+
+.seccion-catalogo > h2 {
+    text-align: center;
+    color: #101c35;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   6. DISTRIBUCIÓN DE PRODUCTOS
+===================================== */
+
+#catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+
+/* =====================================
+   7. TARJETAS DE PRODUCTOS
+===================================== */
+
+.producto {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    position: relative;
+}
+
+.producto:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.13);
+}
+
+
+/* =====================================
+   8. IMÁGENES DE CELULARES
+===================================== */
+
+.imagen-producto {
+    background-color: #ffffff;
+    padding: 20px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-producto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.producto:hover .imagen-producto img {
+    transform: scale(1.06);
+}
+
+
+/* =====================================
+   9. INFORMACIÓN DEL PRODUCTO
+===================================== */
+
+.informacion {
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #edf0f4;
+}
+
+.marca {
+    display: inline-block;
+    color: #0284c7;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.informacion h3 {
+    color: #101c35;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.informacion ul {
+    list-style: none;
+    margin: 12px 0;
+}
+
+.informacion li {
+    color: #64748b;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+
+/* =====================================
+   10. PRECIOS
+===================================== */
+
+.precio {
+    color: #07833c;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   11. ETIQUETA 5G
+===================================== */
+
+.etiqueta {
+    display: inline-block;
+    background-color: #0284c7;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+
+/* =====================================
+   12. PIE DE PÁGINA
+===================================== */
+
+.pie-pagina {
+    background-color: #101c35;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    margin-top: 40px;
+}
+
+.pie-pagina h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.pie-pagina p {
+    color: #cbd5e1;
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+
+/* =====================================
+   13. TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    #catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .navegacion .contenedor {
+        gap: 20px;
+    }
+
+}
+
+
+/* =====================================
+   14. CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .contenedor {
+        width: 94%;
+    }
+
+    .logo h1 {
+        font-size: 27px;
+    }
+
+    .navegacion {
+        padding: 12px 0;
+    }
+
+    .navegacion .contenedor {
+        gap: 12px 18px;
+    }
+
+    .navegacion a {
+        font-size: 12px;
+    }
+
+    .presentacion {
+        padding: 30px 10px;
+    }
+
+    .presentacion h2 {
+        font-size: 23px;
+    }
+
+    .seccion-catalogo > h2 {
+        font-size: 23px;
+    }
+
+    #catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .imagen-producto {
+        height: 165px;
+        padding: 10px;
+    }
+
+    .informacion {
+        padding: 12px 8px;
+    }
+
+    .informacion h3 {
+        font-size: 15px;
+    }
+
+    .informacion li {
+        font-size: 12px;
+    }
+
+    .precio {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =====================================
+   15. PANTALLAS MUY PEQUEÑAS
+===================================== */
+
+@media (max-width: 360px) {
+
+    #catalogo {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-producto {
+        height: 220px;
+    }
+
+}
